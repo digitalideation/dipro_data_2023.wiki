@@ -157,6 +157,9 @@ Die JavaScript Library mappa bietet die Möglichkeit, p5.js mit Mapbox (oder ein
 * https://mappa.js.org/docs/tldr-p5.html
 * https://mappa.js.org/docs/examples-mapbox.html
 
+## turf.js
+* http://turfjs.org/
+Turf.js ist eine JavaScript Library, die viele Funktionen bereitstellt, um mit räumlichen Daten zu arbeitn: z.Bsp. das Zentrum eines Polygons, den kürzesten Weg zwischen zwei Punkten, ohne mit Hindernissen zu kollidieren etc.
 
 ## API Ninja fetch Data
 Manchmal muss man Geodaten aus Adressen abfragen. Eine Möglichkeit dazu bietet die Google API, eine andere zum Beispiel API Ninja. 

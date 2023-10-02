@@ -9,7 +9,7 @@
 
 ## Tutorial 
 * <a href="https://css-tricks.com/using-svg/" target="_top">[Artikel] SVG in HTML </a>
-* <a href="https://www.mediaevent.de/tutorial/svg-javascript.html">[Artikel] SVG in HTML </a>
+* <a href="https://www.mediaevent.de/tutorial/svg-javascript.html">[Artikel] SVG und JavaScript </a>
 
 ## CSS Attribute über JavaScriot steuern
 

@@ -1,5 +1,9 @@
 # Trigger Animationen über Scrollpositionen mit Scrollama 
 
+### Scrollama
+Code https://github.com/russellsamora/scrollama <br/>
+Demo https://russellsamora.github.io/scrollama/basic/ <br/><br/>
+
 ## Basic Step trigger
 https://github.com/russellsamora/scrollama/tree/v2 <br/>
 HTML Aufbau, diejenigen Elemente, die eine Aktion triggern sollen sind mit einer gemeinsamen Klasse (hier `step`) gekennzeichnet.
@@ -30,7 +34,7 @@ Scrollama Library einbinden! Lokal oder von Content Delivery Network:
 ```html
 <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollama/3.2.0/scrollama.js"></script>
 ```
-Überblick JS Aufbau, Big Picturen
+Überblick JS Aufbau, Big Picture
 ```js
 // initialize the scrollama
 var scroller = scrollama();
@@ -49,7 +53,7 @@ function handleStepExit(response) {
 function init() {
                 scroller
 				.setup({
-					step: ".scroll .scroll__text .step",
+					step: ".scroll .scroll__text .step", //hier wird auf die Trigger Elemente zugegriffen
 					debug: false,
 					offset: 0.5
 				})

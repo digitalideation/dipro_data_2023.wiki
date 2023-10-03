@@ -1,17 +1,14 @@
 # Arbeit mit SVG und JavaScript
 
-## Beispiele Websites, die SVG nutzen
-* https://www.pola.com/wecaremore/
-* https://meplace.co/
-* https://miki.ch/
-* https://weprofit.global/
+## Beispiel Visualisierung Farbtafel über SVG
+https://wisotop.de/CIE-Normfarbtafel.php
 
 
 ## Tutorial 
 * <a href="https://css-tricks.com/using-svg/" target="_top">[Artikel] SVG in HTML </a>
 * <a href="https://www.mediaevent.de/tutorial/svg-javascript.html">[Artikel] SVG und JavaScript </a>
 
-## CSS Attribute über JavaScriot steuern
+## CSS Attribute über JavaScript steuern
 
 ## Simples Beispiel
 SVG Code, wichtig jedes Element hat seine eigene, eindeutige id, die im Dokument nur einmal vorkommen darf, hier `id="sun"`
@@ -47,8 +44,7 @@ Click Aktion abfangen, Aktion auslösen, Verändern von CSS Eigenschaften.
 https://github.com/digitalideation/dipro_data_2023/tree/main/SVG_JS
 
 
-## Beispiel Farbtafel
-https://wisotop.de/CIE-Normfarbtafel.php
+
 
 ## CSS Attribute über JavaScript steuern
 Übersicht über die Attribute und die Syntax: https://www.w3schools.com/jsref/dom_obj_style.asp
